@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Al-Azhar</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+</head>
+<body class="bg-[#FFFFFF] text-[#1B3B6F]">
+
+<!-- Navbar -->
+<nav class="bg-[#E6F0FA]/80 backdrop-blur-md border-b border-[#C9A74C] fixed w-full z-50 top-0
+            shadow-[0_8px_20px_rgba(201,167,76,0.4),0_4px_10px_rgba(27,59,111,0.3)]">
+    <div class="container mx-auto px-4 py-4">
+        <div class="flex justify-between items-center">
+            <div class="flex items-center space-x-2">
+                <span class="text-3xl font-bold text-[#1B3B6F] tracking-wide">Al-Azhar</span>
+                <span class="bg-[#C9A74C] text-white text-xs px-2 py-1 rounded-full">Beacon of Knowledge</span>
+            </div>
+            <div class="hidden md:flex space-x-8">
+                <a href="#" class="text-[#3E5A91] hover:text-[#1B3B6F] transition duration-300 font-medium hover:scale-110">Home</a>
+                <a href="#" class="text-[#3E5A91] hover:text-[#1B3B6F] transition duration-300 font-medium hover:scale-110">Academics</a>
+                <a href="#" class="text-[#3E5A91] hover:text-[#1B3B6F] transition duration-300 font-medium hover:scale-110">History</a>
+                <a href="#" class="text-[#3E5A91] hover:text-[#1B3B6F] transition duration-300 font-medium hover:scale-110">Campus</a>
+                <a href="#" class="text-[#3E5A91] hover:text-[#1B3B6F] transition duration-300 font-medium hover:scale-110">Contact Us</a>
+            </div>
+            <div>
+                <button class="bg-[#1B3B6F] text-white px-6 py-2 rounded-lg
+                               hover:bg-[#3E5A91] transition-all duration-300
+                               shadow-md hover:shadow-2xl hover:scale-105 font-semibold">
+                    Learn More
+                </button>
+            </div>
+        </div>
+    </div>
+</nav>
+
+<!-- Hero Section -->
+<div class="pt-20"></div>
+<section class="min-h-screen bg-gradient-to-br from-[#E6F0FA] via-[#F0F8FF] to-[#FFFFFF] flex items-center">
+    <div class="container mx-auto px-4 py-16">
+        <div class="flex flex-col lg:flex-row items-center gap-12">
+            <!-- Text -->
+            <div class="flex-1 space-y-8">
+                <h1 class="text-4xl md:text-6xl font-semibold text-[#3E5A91] leading-tight">
+                    Explore the <span class="font-bold text-[#1B3B6F]">Legacy</span> of Al-Azhar
+                </h1>
+                <p class="text-xl text-[#3E5A91]/80 leading-relaxed">
+                    Discover centuries of Islamic scholarship, architecture, and culture at Al-Azhar University and Mosque, a global beacon of knowledge and faith.
+                </p>
+
+                <!-- Features -->
+                <div class="flex flex-wrap gap-6">
+                    <div class="flex items-center gap-2">
+                        <div class="w-6 h-6 bg-[#C9A74C] rounded-full flex items-center justify-center shadow-inner animate-pulse">
+                            <i class="fas fa-check text-white text-xs"></i>
+                        </div>
+                        <span class="text-[#3E5A91]">Historic Architecture</span>
+                    </div>
+                    <div class="flex items-center gap-2">
+                        <div class="w-6 h-6 bg-[#C9A74C] rounded-full flex items-center justify-center shadow-inner animate-pulse delay-150">
+                            <i class="fas fa-check text-white text-xs"></i>
+                        </div>
+                        <span class="text-[#3E5A91]">Academic Excellence</span>
+                    </div>
+                    <div class="flex items-center gap-2">
+                        <div class="w-6 h-6 bg-[#C9A74C] rounded-full flex items-center justify-center shadow-inner animate-pulse delay-300">
+                            <i class="fas fa-check text-white text-xs"></i>
+                        </div>
+                        <span class="text-[#3E5A91]">Global Influence</span>
+                    </div>
+                </div>
+
+                <!-- Buttons -->
+                <div class="flex flex-wrap gap-4">
+                    <button class="bg-[#1B3B6F] text-white px-8 py-4 rounded-xl text-lg font-semibold
+                                   hover:bg-[#3E5A91] transition-all duration-300
+                                   shadow-lg hover:shadow-2xl
+                                   focus:ring-4 focus:ring-[#1B3B6F]/40
+                                   hover:scale-105">
+                        Explore Al-Azhar
+                    </button>
+                    <button class="border-2 border-[#1B3B6F] text-[#1B3B6F] px-8 py-4 rounded-xl text-lg font-semibold
+                                   hover:border-[#3E5A91] hover:text-[#3E5A91] transition-all duration-300
+                                   flex items-center gap-2 hover:scale-105">
+                        <i class="fas fa-play"></i>
+                        Watch Video
+                    </button>
+                </div>
+            </div>
+
+            <!-- Image -->
+            <div class="flex-1 relative">
+                <div class="w-full h-96 bg-gradient-to-br from-[#C9A74C]/50 to-[#F0F8FF]/50 rounded-3xl shadow-2xl overflow-hidden relative transform hover:scale-105 transition-all duration-500">
+                    <img src="images/الجامع الأزهر.jfif" class="w-full h-full object-cover rounded-3xl">
+                </div>
+
+                <!-- Small Card -->
+                <div class="absolute -bottom-6 -left-6 bg-[#E6F0FA] p-4 rounded-2xl shadow-xl hover:shadow-2xl transition-all duration-300">
+                    <div class="flex items-center gap-3">
+                        <div class="w-12 h-12 bg-[#C9A74C]/20 rounded-full flex items-center justify-center">
+                            <i class="fas fa-university text-[#1B3B6F] text-xl"></i>
+                        </div>
+                        <div>
+                            <p class="text-sm text-[#3E5A91]/70">Students & Alumni</p>
+                            <p class="text-2xl font-bold text-[#1B3B6F]">+5000</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- Services Section -->
+<section class="py-20 bg-[#F0F8FF]">
+    <div class="container mx-auto px-4">
+        <div class="text-center mb-16 space-y-4">
+            <h2 class="text-4xl font-bold text-[#1B3B6F]">Our Academic Services</h2>
+            <p class="text-xl text-[#3E5A91] max-w-2xl mx-auto">
+                Explore the educational programs, research initiatives, and community outreach by Al-Azhar University.
+            </p>
+            <div class="w-24 h-1 bg-[#C9A74C] mx-auto rounded-full"></div>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+            <!-- Service 1 -->
+            <div class="bg-white p-8 rounded-2xl border border-[#F0F0F0] hover:border-[#C9A74C] 
+                        hover:shadow-2xl transition-all duration-300 group">
+                <div class="w-16 h-16 bg-[#E6F0FA] rounded-xl flex items-center justify-center mb-6
+                            group-hover:bg-[#C9A74C] transition-all">
+                    <i class="fas fa-book-open text-3xl text-[#C9A74C] group-hover:text-white transition"></i>
+                </div>
+                <h3 class="text-2xl font-bold mb-3">Education Programs</h3>
+                <p class="text-[#3E5A91] mb-4 leading-relaxed">
+                    Comprehensive programs in Islamic studies, sciences, and modern disciplines.
+                </p>
+                <ul class="space-y-2 text-[#3E5A91]">
+                    <li class="flex items-center gap-2"><i class="fas fa-check text-[#1B3B6F]"></i> Undergraduate & Graduate</li>
+                    <li class="flex items-center gap-2"><i class="fas fa-check text-[#1B3B6F]"></i> Research Opportunities</li>
+                    <li class="flex items-center gap-2"><i class="fas fa-check text-[#1B3B6F]"></i> Community Outreach</li>
+                </ul>
+            </div>
+
+            <!-- Service 2 -->
+            <div class="bg-white p-8 rounded-2xl border border-[#F0F0F0] hover:border-[#1B3B6F] 
+                        hover:shadow-2xl transition-all duration-300 group">
+                <div class="w-16 h-16 bg-[#E6F0FA] rounded-xl flex items-center justify-center mb-6
+                            group-hover:bg-[#1B3B6F] transition-all">
+                    <i class="fas fa-landmark text-3xl text-[#1B3B6F] group-hover:text-white transition"></i>
+                </div>
+                <h3 class="text-2xl font-bold mb-3">Historical Legacy</h3>
+                <p class="text-[#3E5A91] mb-4 leading-relaxed">
+                    Centuries of rich Islamic scholarship, architecture, and global influence.
+                </p>
+                <ul class="space-y-2 text-[#3E5A91]">
+                    <li class="flex items-center gap-2"><i class="fas fa-check text-[#1B3B6F]"></i> Iconic Architecture</li>
+                    <li class="flex items-center gap-2"><i class="fas fa-check text-[#1B3B6F]"></i> Preserved Manuscripts</li>
+                    <li class="flex items-center gap-2"><i class="fas fa-check text-[#1B3B6F]"></i> Cultural Heritage</li>
+                </ul>
+            </div>
+
+            <!-- Service 3 -->
+            <div class="bg-white p-8 rounded-2xl border border-[#F0F0F0] hover:border-[#3E5A91] 
+                        hover:shadow-2xl transition-all duration-300 group">
+                <div class="w-16 h-16 bg-[#E6F0FA] rounded-xl flex items-center justify-center mb-6
+                            group-hover:bg-[#3E5A91] transition-all">
+                    <i class="fas fa-globe text-3xl text-[#3E5A91] group-hover:text-white transition"></i>
+                </div>
+                <h3 class="text-2xl font-bold mb-3">Global Influence</h3>
+                <p class="text-[#3E5A91] mb-4 leading-relaxed">
+                    Promoting Islamic education and culture worldwide through scholarship and outreach.
+                </p>
+                <ul class="space-y-2 text-[#3E5A91]">
+                    <li class="flex items-center gap-2"><i class="fas fa-check text-[#1B3B6F]"></i> International Programs</li>
+                    <li class="flex items-center gap-2"><i class="fas fa-check text-[#1B3B6F]"></i> Alumni Network</li>
+                    <li class="flex items-center gap-2"><i class="fas fa-check text-[#1B3B6F]"></i> Research Collaborations</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</section>
+<section class="py-20 bg-gradient-to-r from-[#C9A74C] to-[#1B3B6F] relative overflow-hidden">
+    <div class="absolute top-0 left-0 w-64 h-64 bg-white/10 rounded-full -translate-x-1/2 -translate-y-1/2"></div>
+    <div class="absolute bottom-0 right-0 w-96 h-96 bg-white/10 rounded-full translate-x-1/2 translate-y-1/2"></div>
+    
+    <div class="container mx-auto px-4 relative z-10">
+        <div class="flex flex-wrap justify-around gap-8 text-center text-white">
+            <!-- stat 1 -->
+            <div>
+                <div class="text-6xl font-bold mb-2">+5000</div>
+                <div class="text-xl text-[#FFD966]">Students & Alumni</div>
+            </div>
+            <!-- stat 2 -->
+            <div>
+                <div class="text-6xl font-bold mb-2">+1000</div>
+                <div class="text-xl text-[#FFD966]">Scholars Trained</div>
+            </div>
+            <!-- stat 3 -->
+            <div>
+                <div class="text-6xl font-bold mb-2">+100</div>
+                <div class="text-xl text-[#FFD966]">Years of Legacy</div>
+            </div>
+            <!-- stat 4 -->
+            <div>
+                <div class="text-6xl font-bold mb-2">+50</div>
+                <div class="text-xl text-[#FFD966]">Academic Programs</div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Stats Section (Optional: could include famous landmarks or alumni) -->
+<section class="py-20 bg-[#F0F8FF]">
+    <div class="container mx-auto px-4">
+        <div class="text-center mb-16">
+            <h2 class="text-4xl font-bold text-[#1B3B6F] mb-4">Al-Azhar Scholars</h2>
+            <p class="text-xl text-[#3E5A91]">Discover some of the most influential scholars of Al-Azhar.</p>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 ">
+            <div class="bg-white shadow-lg rounded-3xl overflow-hidden group hover:shadow-lg hover:shadow-[#C9A74C]/20 transition">
+                <div class="relative h-64 overflow-hidden">
+                    <img src="images/f962cd48-41ed-4a4d-91f0-095deb2ef117.jfif" class="w-full h-full object-cover">
+                </div>
+                <div class="p-6 text-center">
+                    <h3 class="text-xl font-bold">Ahmed El‑Tayeb</h3>
+                    <p class="text-[#1B3B6F] mb-3">Grand Imam of Al-Azhar</p>
+                    <p class="text-[#3E5A91] text-sm">Leading Islamic scholar and current Grand Imam of Al-Azhar since 2010.</p>
+                </div>
+            </div>
+
+            <div class="bg-white shadow-lg  rounded-3xl overflow-hidden group hover:shadow-lg hover:shadow-[#C9A74C]/20 transition">
+                <div class="relative h-64 overflow-hidden">
+                    <img src="images/2222.jpg" class="w-full h-full object-cover">
+                </div>
+                <div class="p-6 text-center">
+                   <h3 class="text-xl font-bold"> Mohamed sayid Eltantawy</h3>
+                    <p class="text-[#1B3B6F] mb-3">Former Grand Imam</p>
+                    <p class="text-[#3E5A91] text-sm">One of the most prominent modern scholars of Al-Azhar.</p>
+                </div>
+            </div>
+
+            <div class="bg-white shadow-lg rounded-3xl overflow-hidden group hover:shadow-lg hover:shadow-[#C9A74C]/20 transition ">
+                <div class="relative h-64 overflow-hidden">
+                    <img src="images/art-250918-3.jpg.webp" class="w-full h-full object-cover">
+                </div>
+                <div class="p-6 text-center">
+                    <h3 class="text-xl font-bold"> Mohamed Abduh</h3>
+                    <p class="text-[#1B3B6F] mb-3">Islamic Reformer</p>
+                    <p class="text-[#3E5A91] text-sm">A pioneering scholar who helped reform Islamic education and thought.</p>
+                </div>
+            </div>
+
+            <div class="bg-white shadow-lg rounded-3xl overflow-hidden group hover:shadow-lg hover:shadow-[#C9A74C]/20 transition">
+                <div class="relative h-64 overflow-hidden">
+                    <img src="images/images.jfif" class="w-full h-full object-cover">
+                </div>
+                <div class="p-6 text-center">
+                    <h3 class="text-xl font-bold"> Jad al‑Haq Ali Jad al‑Haq</h3>
+                    <p class="text-[#3E5A91] mb-3">Grand Imam of Al-Azhar</p>
+                    <p class="text-[#3E5A91] text-sm">Renowned scholar who played a major role in Islamic jurisprudence.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Contact & Footer -->
+<footer class="bg-[#1B3B6F] text-white">
+    <!-- Contact Section -->
+    <div class="container mx-auto px-4 py-16">
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-12">
+            
+            <!-- Contact Form -->
+            <div class="bg-[#0F2A50] p-8 rounded-3xl">
+                <h3 class="text-2xl font-bold mb-6">Contact Al-Azhar</h3>
+                <form class="space-y-6">
+                    <div>
+                        <input type="text" placeholder="Full Name" 
+                               class="w-full p-4 bg-[#142C50] border border-[#274B8F] rounded-lg text-white
+                                      placeholder-[#FFD966]
+                                      focus:ring-4 focus:ring-[#FFD966] focus:outline-none
+                                      transition">
+                    </div>
+                    <div>
+                        <input type="email" placeholder="Email Address" 
+                               class="w-full p-4 bg-[#142C50] border border-[#274B8F] rounded-lg text-white
+                                      placeholder-[#FFD966]
+                                      focus:ring-4 focus:ring-[#FFD966] focus:outline-none
+                                      transition">
+                    </div>
+                    <div>
+                        <textarea rows="5" placeholder="Your message..."
+                                  class="w-full p-4 bg-[#142C50] border border-[#274B8F] rounded-lg text-white
+                                         placeholder-[#FFD966]
+                                         focus:ring-4 focus:ring-[#FFD966] focus:outline-none
+                                         transition"></textarea>
+                    </div>
+                    <button class="w-full bg-[#FFD966] text-[#1B3B6F] py-4 rounded-lg font-semibold
+                                   hover:bg-[#FFC700] transition-all duration-300
+                                   focus:ring-4 focus:ring-[#FFD966]/50">
+                        Send Message
+                    </button>
+                </form>
+            </div>
+
+            <!-- Contact Info & Map -->
+            <div class="space-y-8">
+                <h3 class="text-2xl font-bold">Contact Information</h3>
+                
+                <div class="space-y-4">
+                    <div class="flex items-center gap-4">
+                        <div class="w-12 h-12 bg-[#FFD966]/20 rounded-lg flex items-center justify-center">
+                            <i class="fas fa-map-marker-alt text-[#FFD966] text-xl"></i>
+                        </div>
+                        <div>
+                            <p class="text-[#FFD966]/70 text-sm">Address</p>
+                            <p class="font-medium">Cairo, Egypt</p>
+                        </div>
+                    </div>
+                    
+                    <div class="flex items-center gap-4">
+                        <div class="w-12 h-12 bg-[#FFD966]/20 rounded-lg flex items-center justify-center">
+                            <i class="fas fa-phone text-[#FFD966] text-xl"></i>
+                        </div>
+                        <div>
+                            <p class="text-[#FFD966]/70 text-sm">Phone</p>
+                            <p class="font-medium">+20 123 456 7890</p>
+                        </div>
+                    </div>
+                    
+                    <div class="flex items-center gap-4">
+                        <div class="w-12 h-12 bg-[#FFD966]/20 rounded-lg flex items-center justify-center">
+                            <i class="fas fa-envelope text-[#FFD966] text-xl"></i>
+                        </div>
+                        <div>
+                            <p class="text-[#FFD966]/70 text-sm">Email</p>
+                            <p class="font-medium">info@azhar.edu.eg</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Map Placeholder -->
+                <div class="h-48 bg-[#0F2A50] rounded-2xl overflow-hidden">
+                    <div class="w-full h-full bg-gradient-to-br from-[#142C50] to-[#1B3B6F] 
+                                flex items-center justify-center text-[#FFD966]/50">
+                        <i class="fas fa-map text-4xl opacity-50"></i>
+                        <span class="ml-2">Campus Map</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer Bottom -->
+    <div class="border-t border-[#274B8F]">
+        <div class="container mx-auto px-4 py-6">
+            <div class="flex flex-col md:flex-row justify-between items-center gap-4">
+                <div class="text-[#FFD966]/70 text-sm">
+                    © 2026 Al-Azhar University. All rights reserved.
+                </div>
+                <div class="flex gap-6">
+                    <a href="#" class="text-[#FFD966]/70 hover:text-[#FFD966] transition">
+                        <i class="fab fa-facebook-f text-xl"></i>
+                    </a>
+                    <a href="#" class="text-[#FFD966]/70 hover:text-[#FFD966] transition">
+                        <i class="fab fa-twitter text-xl"></i>
+                    </a>
+                    <a href="#" class="text-[#FFD966]/70 hover:text-[#FFD966] transition">
+                        <i class="fab fa-linkedin-in text-xl"></i>
+                    </a>
+                    <a href="#" class="text-[#FFD966]/70 hover:text-[#FFD966] transition">
+                        <i class="fab fa-instagram text-xl"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+</footer>

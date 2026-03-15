@@ -1,0 +1,1105 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Jost', sans-serif;
+    line-height: 1.6;
+    color: #333;
+    /* background: linear-gradient(135deg, #161515 0%, #161616 100%);  */
+    background-color: #000;
+    overflow-x: hidden;
+}
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 10px;
+}
+a {
+    text-decoration: none;
+    color: inherit;
+}
+a:hover {
+    color: #00FF00;
+}
+/* /////////////////////////////////////////////// */
+
+.header-area .area-1{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 8px 0;
+    font-family: 'Jost', sans-serif;
+}
+.header-area .area-1 a{
+    position: relative;
+    display: inline-block; 
+    text-decoration: none;
+    color: rgb(241, 236, 236);
+    font-size: 14px;
+    margin-right: 18px;
+    transition: color .3s ease;
+}
+.header-area .area-1 a:not(.i-1)::before,
+.header-area .area-1 a:not(.i-1)::after{
+    content: "";
+    position: absolute;
+    top: 50%;
+    width: 1px;
+    height: 0px;
+    background-color: #00FF00;
+    transform: translateY(-50%);
+}
+.header-area .area-1 a:not(.i-1)::before{
+    right: 100%;
+    margin-right: 8px;
+    transform-origin: bottom;
+    transition: height 0.6s ease;
+}
+.header-area .area-1 a:not(.i-1)::after{
+    left: 100%;
+    margin-left: 8px;
+    transform-origin: top;
+    transition: height 0.3s ease;
+}
+.header-area .area-1 a:not(.i-1):hover::before,
+.header-area .area-1 a:not(.i-1):hover::after{
+    height: 18px;
+}
+.header-area .area-1 .i-1 {
+    position: relative;
+    display: inline-block;
+    cursor: pointer;
+}
+.header-area .area-1 .i-1::before,
+.header-area .area-1 .i-1::after {
+    content: "";
+    position: absolute;
+    top: 50%;
+    width: 1px;
+    height: 0;
+    background-color: #00FF00;
+    transform: translateY(-50%);
+    transition: height 0.3s ease;
+}
+.header-area .area-1 .i-1::before {
+    right: 100%;
+    margin-right: 8px;
+    transform-origin: bottom;
+    transition: height 0.6s ease;
+}
+.header-area .area-1 .i-1::after {
+    left: 100%;
+    margin-left: 8px;
+    transform-origin: top;
+    transition: height 0.3s ease;
+}
+.header-area .area-1 .i-1:hover::before,
+.header-area .area-1 .i-1:hover::after {
+    height: 18px;
+}
+.header-area .area-1 .i-1 i {
+    font-size: 14px;
+    transition: transform .4s ease;
+}
+.header-area .area-1 .i-1:hover i {
+    transform: rotateY(180deg);
+}
+.header-area .area-1 div{
+    display: flex;
+    align-items: center;
+}
+hr {
+    border: none;
+    border-top: 1px solid black;
+}
+/* //////////////////////////////////////// */
+.area-2{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    
+}
+.left-area img{
+    display: block;
+}
+.center-area nav ul{
+    list-style: none;
+    display: flex;
+    gap: 15px;
+}
+.center-area nav ul li{
+    position: relative;
+}
+.link-center{
+    position: relative;
+    text-decoration: none;
+    color: #f0eaea;
+    font-size: 16px;
+    font-weight: 500;
+    padding: 8px 14px;
+}
+.link-center::after{
+    content: "";
+    position: absolute;
+    inset: 0;
+    border: 2px solid #00FF00;
+    transform: scale(0);
+    transition: 0.4s;
+}
+.link-center:hover::after{
+    transform: scale(1);
+}
+.angle{
+    margin-left: 5px;
+    font-size: 12px;
+}
+.main-menue{
+    position: relative;
+}
+.drop-menue{
+    position: absolute;
+    transform: translateX(-30%);
+    width: 300px;
+    background-color: #fff;
+    padding: 35px 20px;
+    display: flex;   
+    justify-content: space-between;
+    opacity: 0;
+    visibility: hidden;
+    transition: 0.4s;
+    z-index: 999;
+    border-radius: 20px;
+}
+
+.main-menue:hover .drop-menue{
+    opacity: 1;
+    visibility: visible;
+    top: 45px;
+}
+.drop-menue ul{
+    list-style: none;
+    display: flex;
+    flex-direction: column;  
+}
+
+.first-li{
+    font-size: 16px;
+    font-weight: bold;
+    margin-bottom: 10px; 
+    border-bottom:  dotted 2px  black ;
+   }
+.link-drop{
+    text-decoration: none;
+    color: #555;
+    font-size: 14px;
+    transition: 0.3s;
+    display: inline-block;
+    transition: 0.3s ease;
+}
+.link-drop:hover{
+    color: #00FF00;
+    transform: scale(1.1) translateX(5px);
+}
+
+.num{
+    position: relative;
+    border-radius: 10px;
+    width: 20px;
+    height: 20px;
+    background-color: rgb(247, 8, 8);
+    bottom: 45px;
+    left: 3px;
+}
+.fa-solid.fa-2{
+    font-size: 14px;
+    margin: 5px 0 0 5px;
+    position: absolute;
+    color: rgb(19, 18, 18);
+}
+.right-area{
+    display: flex;
+    gap: 20px;
+}
+.right-area a{
+    color: #f1f0f0;
+    font-size: 18px;
+    transition: 0.3s;
+}
+.right-area a:hover{
+    color: #00FF00;
+}
+/* ////////////////////////////////////////////////////////// */
+.area-3 {
+    padding: 10px ;
+    text-align: center;
+    font-family: Arial, sans-serif;
+    background-color: burlywood;
+}
+.area-3 p {
+    font-size: 18px;
+    color: #333;
+}
+.area-3 a {
+    position: relative;     
+    text-decoration: none;   
+    color: #000;
+    font-weight: bold;
+    transition: letter-spacing 0.3s ease;  
+    letter-spacing: normal;
+}
+.area-3 a::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -3px;         
+    width: 100%;            
+    height: 2px;           
+    background-color: #000;
+    transition: all 0.3s ease;
+}
+.area-3 a:hover {
+    letter-spacing: 3px;    
+}
+/* //////////////////////////////////////////////////////////// */
+.main-background {
+    background-image: url('../images/638446879_862701056788251_8815925958531122263_n.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 600px;
+    display: flex;
+    align-items: center;
+    text-align: center;
+    color: #fff;
+    position: relative;
+    overflow: hidden;
+}
+.main-background::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: linear-gradient(45deg, rgba(0, 0, 0, 0.4) 0%, rgba(0, 0, 0, 0.2) 100%); 
+    z-index: 1;
+}
+.text-center {
+    position: relative;
+    z-index: 2;
+    max-width: 600px;
+    margin-left: 200PX ;
+    animation: fadeIn 1s ease-in-out; 
+}
+
+@keyframes fadeIn { 
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.text-center span {
+    font-size: 16px;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    color: #fff;
+    display: block;
+    margin-bottom: 10px;
+    font-weight: 300;
+}
+
+.text-center h1 {
+    font-size: 50px;
+    margin: 20px 0;
+    font-family: 'Merriweather', serif;
+    font-weight: 700;
+    line-height: 1.2;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5); 
+}
+
+.text-center p {
+    font-size: 18px;
+    margin-bottom: 40px;
+    line-height: 1.6;
+    font-weight: 400;
+    opacity: 0.9;
+    color: rgb(192, 187, 187);
+}
+
+.text-center a {
+    background-color: #5d9726;
+    color: #fff;
+    padding: 15px 40px;
+    font-weight: 600;
+    font-size: 16px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    transition: all 0.3s ease;
+    display: inline-block;
+    /* box-shadow: 0 4px 8px #00FF00;  */
+}
+
+.text-center a:hover {
+    background-color: transparent;
+    color: white;
+    transform: translateY(-2px); 
+    box-shadow: 0 6px 12px #00FF00; 
+}
+/* /////////////////////////////////////////////////////////// */
+/* Section One */
+.section-one{
+    padding: 70px 0;
+}
+.type-product{
+    display: flex;
+    gap: 30px;
+    align-items: stretch;
+}
+.type-product > div{
+    position: relative;
+    flex: 1;
+    height: 380px;
+    overflow: hidden;
+    cursor: pointer;
+}
+.type-product img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: transform .6s ease;
+}
+.product{
+    position: absolute;
+    bottom: 35px;
+    left: 50%;
+    transform: translateX(-50%);
+    text-align: center;
+    z-index: 2;
+    transition: .4s ease;
+}
+.product h2{
+    font-size: 24px;
+    margin-bottom: 5px;
+    transition: .4s ease;
+    white-space: nowrap;
+    color: rgb(170, 169, 169);
+}
+.product a{
+    display: inline-block;
+    font-size: 14px;
+    text-decoration: none;
+    opacity: 0;
+    transform: translateY(10px);
+    transition: .4s ease;
+    position: relative;
+    color: white;
+}
+.product a::after{
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -6px;
+    width: 100%;
+    height: 2px;
+    background-color: #4e4d4d;
+}
+.type-product > div:hover img{
+    transform: scale(1.1);
+}
+.type-product > div:hover .product{
+    bottom: 60px;
+}
+.type-product > div:hover .product a{
+    opacity: 1;
+    transform: translateY(0);
+}
+/* /////////////////////////////////////////////////////////////// */
+/* Section Two */
+/* --- Section Two (Trending) Full Setup --- */
+
+/* --- الإعدادات العامة للسكشن --- */
+/* السكشن الأساسي */
+/*Section Two*/
+.section-two {
+    padding: 70px 0;
+}
+.trend-area {
+    position: relative;
+}
+.trending {
+    display: flex;
+    justify-content: space-between; 
+    align-items: flex-end;
+    margin-bottom: 45px;
+    border-bottom: 1px solid #e0e0e0;
+    padding-bottom: 15px;
+}
+.trending h2 {
+    font-size: 32px;
+    font-weight: 700;
+    margin: 0;
+    color: white;
+}
+.trending-type {
+    display: flex;
+    gap: 25px;
+}
+.trending-type a {
+    text-decoration: none;
+    color: rgb(176, 172, 172);
+    font-size: 18px;
+    font-weight: 500;
+    position: relative;
+    transition: 0.3s;
+}
+.link-select {
+    color: #D4AF37 !important;
+}
+.link-select::after {
+    content: "";
+    position: absolute;
+    width: 100%;
+    height: 3px;
+    background-color: #D4AF37;
+    bottom: -18px; 
+    left: 0;
+}
+.product-trend {
+    display: flex;
+    justify-content: space-between;
+    gap: 30px;
+}
+.product-trend > div {
+    flex: 1;
+    text-align: center;
+    position: relative;
+    perspective: 1000px;
+}
+.product-trend img {
+    width: 100%;
+    height: 380px;
+    object-fit: cover;
+    display: block;
+}
+.icon {
+    position: absolute;
+    top: 80%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    display: flex;
+    gap: 12px;
+    opacity: 0;
+    visibility: hidden;
+    z-index: 5;
+    transition: 0.4s ease;
+}
+.product-trend > div:hover .icon {
+    opacity: 1;
+    visibility: visible;
+}
+.icon a {
+    background-color: rgb(129, 127, 127);
+    width: 45px;
+    height: 45px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #181717;;
+    transition: 0.3s;
+    text-decoration: none;
+}
+.icon a:hover {
+    color: #fff;
+    transform: translateY(-3px);
+}
+.icon a i {
+    margin-top: 15px;
+}
+.product-trend a {
+    display: inline-block;
+    margin-top: 20px;
+    font-size: 18px;
+    font-weight: 600;
+    color: #fbf6f6;
+    transition: 0.3s;
+}
+.product-trend div:hover > a {
+    color: #D4AF37;
+}
+.product-trend p {
+    font-size: 18px;
+    color: #aaa;
+    margin-top: 8px;
+    font-weight: 700;
+}
+.product-trend span {
+    text-decoration: line-through;
+    color: #aaa;
+    margin-left: 8px;
+    font-size: 15px;
+    font-weight: 400;
+}
+
+.left:hover, .right:hover {
+    color: white;
+}
+.trend-area {
+    position: relative;
+    padding: 0 50px; 
+}
+
+.left, .right {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: 24px;
+    color: #D4AF37; 
+    cursor: pointer;
+    z-index: 10;
+    transition: 0.3s;
+}
+.left { 
+    left: 0px; 
+}
+.right { 
+    right: 0px; 
+}
+
+.left:hover, .right:hover {
+    color: #fff;
+    transform: translateY(-50%) scale(1.2);
+}
+.img-box {
+    position: relative;
+    width: 100%;
+    height: 380px;
+    transform-style: preserve-3d; 
+    transition: transform 0.8s cubic-bezier(0.4, 0, 0.2, 1); 
+}
+.product-trend > div:hover .img-box {
+    transform: rotateY(180deg);
+}
+.front-img, .back-img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    backface-visibility: hidden; 
+    border-radius: 10px; 
+}
+.back-img {
+    transform: rotateY(180deg);
+}
+.front-img, .back-img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    backface-visibility: hidden; 
+    -webkit-backface-visibility: hidden; 
+    transform-style: preserve-3d;
+    display: block;
+}
+
+.img-box {
+    position: relative;
+    width: 100%;
+    height: 380px;
+    transform-style: preserve-3d;
+    transition: transform 0.6s ease-in-out; 
+    background-color: transparent; 
+}
+/* --- السكشن التاني بالكامل --- */
+.section-two { padding: 70px 0; background: #000; }
+.section-two .trend-area { position: relative; }
+.section-two .product-trend { display: flex; justify-content: space-between; gap: 30px; }
+.section-two .product-trend > div { flex: 1; text-align: center; }
+
+/* الصندوق اللي بيلف */
+.section-two .img-box {
+    position: relative;
+    width: 100%;
+    height: 380px;
+    perspective: 1000px; /* العمق */
+    transform-style: preserve-3d;
+    transition: transform 0.6s ease; /* سرعة القلبة */
+}
+
+/* حركة القلبة عند الهوفر */
+.section-two .product-trend > div:hover .img-box {
+    transform: rotateY(180deg);
+}
+
+.section-two .front-img, .section-two .back-img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    backface-visibility: hidden; /* يخفي الضهر وهو بيلف */
+    border-radius: 10px;
+}
+
+.section-two .back-img {
+    transform: rotateY(180deg); /* الصورة التانية مقلوبة جاهزة */
+}
+/* ////////////////////////////////////////////////////////////////// */
+/* Section Three */
+.section-three {
+    padding: 50px 0;
+    background-color: #fff;
+    text-align: center;
+}
+hr{
+   border-top: 1px solid rgb(247, 243, 243);
+}
+.customer h2 {
+    font-size: 30px;
+    margin-bottom: 20px;
+    text-align: center;
+    color: white;
+     padding: 20px 0 0 0 ;
+}
+
+.customer p {
+    font-size: 18px;
+    margin-top: 20px;
+    max-width: 600px;
+    margin-left: auto;
+    margin-right: auto;
+    color: rgb(173, 171, 171);
+    padding: 0 30px ;
+}
+
+.customer div {
+    display: inline-block;
+    text-align: center;
+}
+
+.customer img {
+    width: 70px;
+    height: 70px;
+    border-radius: 50%; /* CSS3 border-radius */
+  top: 5px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* CSS3 box-shadow */
+    transition: transform 0.3s ease;
+    position: relative;
+    left: 550px;
+    
+}
+
+.customer img:hover {
+    transform: scale(1.1); /* CSS3 scale */
+}
+
+.name-customer h4 {
+    font-size: 20px;
+    margin-bottom: 5px;
+     position: relative;
+    left: 540px;
+    color: white;
+   top: 5px;
+  
+}
+
+.name-customer p {
+   color:  rgb(173, 171, 171);
+     font-size: 15px;
+      position: relative;
+    left: 540px;
+    bottom: 10px;
+     padding-bottom: 30px;
+}
+.section-four {
+    padding: 50px 0;
+    /* background: linear-gradient(135deg, #f9f9f9 0%, #e9ecef 100%);  */
+    background-color: #000;
+}
+
+.may-like h2 {
+    font-size: 36px;}
+/* }///////////////////////////////////////////////////////////////// */
+/* --- السكشن الرابع: حركة الزحلقة --- */
+
+.section-four .img-box {
+    position: relative;
+    width: 100%;
+    height: 380px;
+    overflow: hidden; /* ضروري عشان الصورة اللي فوق متتشفش وهي برا */
+    transform: none !important; /* نلغي الدوران بتاع السكشن التاني */
+    transform-style: flat !important; /* نلغي الـ 3D */
+    transition: none !important;
+}
+
+/* نلغي أي هافر دوران موروث للـ img-box في السكشن ده */
+.section-four .product-trend > div:hover .img-box {
+    transform: none !important;
+}
+
+/* صورة الوش (الأصلية) */
+.section-four .front-img {
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+    transform: none !important;
+    backface-visibility: visible !important;
+    opacity: 1;
+    transition: 0.5s ease-in-out;
+}
+
+/* صورة الضهر (اللي هتنزل من فوق) */
+.section-four .back-img {
+    position: absolute;
+    top: -100%; /* ارميها فوق الصندوق تماماً */
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 2;
+    transform: none !important; /* نلغي الدوران 180 درجة */
+    backface-visibility: visible !important;
+    transition: top 0.5s ease-in-out, opacity 0.3s !important;
+    opacity: 0;
+}
+
+/* --- تأثير الهافر (الحركة) --- */
+
+/* لما نلمس الـ div: صورة الضهر تنزل لمكانها */
+.section-four .product-trend > div:hover .back-img {
+    top: 0;
+    opacity: 1;
+}
+
+/* اختيار اختياري: لو عايز الصورة الأصلية تختفي شوية لما التانية تنزل */
+.section-four .product-trend > div:hover .front-img {
+    opacity: 0.5;
+}
+
+/* --- الأيقونات --- */
+.section-four .icon {
+    z-index: 10 !important;
+    transform: translate(-50%, -50%) !important; /* نلغي الـ rotateY بتاع السكشن التاني */
+}
+
+/* تعديل العنوان r1 عشان ميهربش منك */
+.r1 {
+    position: relative;
+    left: 0 !important; /* شيل الـ 400px دي عشان العنوان ميروحش بعيد */
+    text-align: center;
+    width: 100%;
+    color: white;
+}
+/* //////////////////////////////////////////////////////// */
+/* Section Five */
+.section-five {
+    padding: 50px 0;
+    background-color: rgb(14, 13, 13);
+}
+
+.section-five h2 {
+    font-size: 36px;
+    margin-bottom: 30px;
+    text-align: center;
+    color: white;
+}
+
+.latest-news {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.latest-news div {
+    flex: 1;
+    padding: 20px;
+    transition: transform 0.3s ease;
+}
+.latest-news p{
+    color: rgb(175, 173, 173);
+}
+
+.latest-news img {
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+    margin-bottom: 15px;
+}
+.latest-news img:hover {
+    transform: scale(1.05);
+}
+.latest-news span {
+    color: #aaabac;
+    font-weight: bold;
+}
+
+.latest-news a {
+    font-size: 18px;
+    font-weight: bold;
+    margin: 10px 0;
+    display: block;
+    color: white;
+}
+
+.more {
+    color: #007bff;
+    font-weight: bold;
+    transition: color 0.3s ease;
+    text-decoration: underline;
+}
+
+.more:hover {
+    color: #0056b3;
+}
+/* ///////////////////////////////////////////////////////////////// */
+/* ===== Section Six (Delivery) ===== */
+.section-six{
+    width: 100%;
+    background: #fff;
+    padding: 70px 0;
+}
+
+.delivery{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    text-align: center;
+}
+
+.delivery > div{
+    width: 22%;
+}
+
+.delivery > div > div{
+    position: relative;
+    width: 60px;
+    height: 60px;
+    margin: auto;
+}
+
+.delivery i{
+    font-size: 40px;
+    color: #cfcfcf;
+    position: absolute;
+    top: 0;
+    left: 0;
+}
+
+.delivery #icon{
+    color: #1d2547;
+    left: 8px;
+    top: 6px;
+}
+
+.delivery h3{
+    margin-top: 20px;
+    font-size: 18px;
+    font-weight: bold;
+    color: #000;
+}
+
+.delivery p{
+    margin-top: 8px;
+    color: #777;
+    font-size: 14px;
+}
+.delivery > div > div{
+    position: relative;
+    width: 60px;
+    height: 60px;
+    margin: auto;
+    overflow: hidden;
+}
+.delivery i:first-child{
+    font-size: 40px;
+    color: #cfcfcf;
+    position: absolute;
+    top: 0;
+    left: 0;
+    transition: 0.4s;
+}
+
+.delivery #icon{
+    font-size: 40px;
+    color: #1d2547;
+    position: absolute;
+    top: 20px;          
+    left: 8px;
+    opacity: 0;       
+    transition: 0.4s;
+}
+
+.delivery > div > div:hover i:first-child{
+    transform: translateY(-20px);
+    opacity: 0;
+}
+
+.delivery > div > div:hover #icon{
+    top: 0;
+    opacity: 1;
+}
+
+/* ////////////////////////////////////////////////////////// */
+
+/* ===== Footer ===== */
+.footer{
+    width: 100%;
+    background: #111;
+    color: #fff;
+    padding-top: 60px;
+}
+
+.footer-site{
+    width: 100%;
+}
+.div1{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #333;
+    padding-bottom: 40px;
+}
+
+.div1 h2{
+    font-size: 26px;
+    margin-bottom: 10px;
+}
+
+.div1 p{
+    color: #aaa;
+}
+
+.send-email{
+    display: flex;
+}
+
+.send-email input{
+    width: 350px;
+    height: 45px;
+    padding-left: 15px;
+    border: none;
+    outline: none;
+    margin-right: 10px;
+}
+
+.send-email .subscribe{
+    background: red;
+    color: #fff;
+    padding: 0 30px;
+    line-height: 45px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.div1 i{
+    color: #aaa;
+    font-size: 20px;
+    margin-left: 15px;
+}
+
+.div1 i:hover{
+    color: red;
+    transition: 0.3s;
+    transform: scale(1.2);
+}
+.div2{
+    display: flex;
+    justify-content: space-between;
+    margin-top: 60px;
+}
+
+.div2 img{
+    height: 140px;
+}
+
+.div2 h3{
+    margin-bottom: 20px;
+}
+
+.div2 a{
+    display: block;
+    color: #aaa;
+    margin-bottom: 10px;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.div2 a:hover{
+    color: red;
+    text-decoration: underline;
+    transform: scale(1.08);
+}
+
+.div3{
+    text-align: center;
+    margin-top: 50px;
+    padding-bottom: 30px;
+    color: #aaa;
+    font-size: 14px;
+}
+
+.div3 span{
+    color: red;
+}
+
+.div3 a{
+    color: red;
+    text-decoration: none;
+}
+.div3 span i{
+    animation: heartBeat 1s infinite;
+    display: inline-block;
+    color: red;
+}
+
+@keyframes heartBeat {
+    0%{
+        transform: scale(1);
+    }
+    25%{
+        transform: scale(1.2);
+    }
+    50%{
+        transform: scale(1);
+    }
+    75%{
+        transform: scale(1.2);
+    }
+    100%{
+        transform: scale(1);
+    }
+}
+.section-two, .section-four, .setction-three {
+    position: relative; 
+    overflow: hidden;    
+}
+.left {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    left: 20px; 
+    z-index: 10;
+}
+
+.right {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    right: 20px; 
+    z-index: 10;
+}
+.product-trend div:nth-child(1):hover img {
+    content: url('images/trend1-back.jpg');
+}
+.product-trend div:nth-child(2):hover img {
+    content: url('images/trend2-back.jpg');
+}
+.product-trend div:nth-child(3)hover img {
+    content: url('images/trend3-back.jpg');
+}
+.product-trend div:nth-child(4):hover img {
+    content: url('images/trend4-back.jpg');
+}
